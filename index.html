@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OfferStore</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./dist/output.css" />
+    <style>
+      body {
+        font-family: "Inter", sans-serif; /* Sizga mos shriftni tanlashingiz mumkin */
+        background-color: #1a1a1a;
+        color: #ffffff;
+      }
+      .hero-section {
+        background-color: #0c0c0c;
+      }
+      .main-button {
+        background-color: #6a44ff;
+        color: white;
+        padding: 12px 30px;
+        border-radius: 8px;
+        font-weight: 600;
+        transition: background-color 0.3s;
+      }
+      .main-button:hover {
+        background-color: #5838d1;
+      }
+      .stat-item h3 {
+        font-size: 2.5rem;
+        font-weight: 700;
+      }
+      .stat-item p {
+        color: #a0a0a0;
+        font-size: 0.875rem;
+      }
+      .section-title {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 2rem;
+      }
+      .card {
+        background-color: #262626;
+        border-radius: 12px;
+        padding: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header class="hero-section py-4 px-6 md:px-12">
+      <div class="container mx-auto flex justify-between items-center">
+        <h1 class="text-2xl font-bold">OfferStore</h1>
+        <nav class="hidden md:flex space-x-8 items-center text-sm">
+          <a href="#" class="text-gray-300 hover:text-white">Advantages</a>
+          <a href="#" class="text-gray-300 hover:text-white">Services</a>
+          <a href="#" class="text-gray-300 hover:text-white">Products</a>
+          <a href="#" class="text-gray-300 hover:text-white">Contacts</a>
+        </nav>
+        <button class="md:hidden text-2xl">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero-section py-20 px-6">
+      <div class="container mx-auto text-center">
+        <h2
+          class="text-4xl md:text-5xl font-bold max-w-3xl mx-auto leading-tight"
+        >
+          Reliable partnership  with <br> direct advertiser
+        </h2>
+        <p class="text-gray-400 mt-6 max-w-2xl mx-auto">
+          We are ready to supercharge your income and join the fastest world of
+          modern affiliate marketing together. Leverage our diverse capabilities
+          and experience to make your profits and seamless collaboration.
+        </p>
+        <button class="main-button mt-8">Join to the team</button>
+      </div>
+    </main>
+
+    <!-- Stats Section -->
+    <section class="hero-section py-12 px-6">
+      <div
+        class="container mx-auto grid grid-cols-2 md:grid-cols-5 gap-8 text-center"
+      >
+        <div class="stat-item">
+          <h3>450 k</h3>
+          <p>leads per day</p>
+        </div>
+        <div class="stat-item">
+          <h3>300 k</h3>
+          <p>per every month</p>
+        </div>
+        <div class="stat-item">
+          <h3>> 7 min $</h3>
+          <p>on average</p>
+        </div>
+        <div class="stat-item">
+          <h3>7 countries</h3>
+          <p>of our presence</p>
+        </div>
+        <div class="stat-item col-span-2 md:col-span-1">
+          <h3>57 offers</h3>
+          <p>on average</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Representation Section -->
+    <section class="py-20 px-6 bg-white">
+      <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <img
+            src="./assets/images/map.png"
+            alt="Map of Latin America"
+            class="mx-auto"
+          />
+        </div>
+        <div class="text-center md:text-left">
+          <h2 class="text-3xl font-bold text-black">
+            Represented in
+            <span class="text-purple-400">Peru, Chile, Mexico, Columbia</span>
+          </h2>
+          <p class="text-gray-400 mt-4">
+            The final target audience is male, from 30 to 60 years old.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rates Section -->
+    <section class="py-20 px-6 bg-white">
+      <div class="container mx-auto grid md:grid-cols-2 gap-12 items-end">
+        <div class="text-center md:text-left">
+          <h2 class="text-3xl font-bold text-black">
+            We offer <span class="text-purple-400">high rates</span> in Latin
+            America
+          </h2>
+          <p class="text-5xl font-bold mt-2 text-purple-400">up to $25</p>
+        </div>
+        <div class="flex justify-center items-end space-x-4 h-64">
+          <div
+            class="w-16 bg-purple-400/50 rounded-t-lg"
+            style="height: 30%"
+          ></div>
+          <div
+            class="w-16 bg-purple-500/70 rounded-t-lg"
+            style="height: 60%"
+          ></div>
+          <div
+            class="w-16 bg-yellow-500/80 rounded-t-lg"
+            style="height: 90%"
+          ></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Why we can do that" Section -->
+    <section class="py-20 px-6">
+      <div class="container mx-auto">
+        <h2 class="section-title text-center">Why we can do that ?</h2>
+        <div class="grid md:grid-cols-3 gap-8 mt-12 text-center md:text-left">
+          <!-- Item 1 -->
+          <div>
+            <img
+              src="./assets/images/production.png"
+              alt="Own production"
+              class="rounded-lg mb-4 w-full h-48 object-cover"
+            />
+            <h3 class="text-xl font-bold">Own production</h3>
+            <p class="text-gray-400 mt-2">
+              from 2017 to 2024 - 146 382 packages. a most active month, so we
+              are totally independent supplier
+            </p>
+          </div>
+          <!-- Item 2 -->
+          <div>
+            <img
+              src="./assets/images/delivery.png"
+              alt="Own delivery service"
+              class="rounded-lg mb-4 w-full h-48 object-cover"
+            />
+            <h3 class="text-xl font-bold">Own delivery service</h3>
+            <p class="text-gray-400 mt-2">
+              Allows to deliver goods very fast, which reduces a great burnout
+              of orders and create a good brand loyalty
+            </p>
+          </div>
+          <!-- Item 3 -->
+          <div>
+            <img
+              src="./assets/images/call-centre.png"
+              alt="Own call-centre"
+              class="rounded-lg mb-4 w-full h-48 object-cover"
+            />
+            <h3 class="text-xl font-bold">Own call-centre</h3>
+            <p class="text-gray-400 mt-2">
+              has only qualified employees, we ensure a high percentage of
+              confirmation, about 37%
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Statistics Section -->
+    <section class="py-20 px-6">
+      <div class="container mx-auto text-center">
+        <h2 class="section-title">
+          Below you can find statistics on our best products
+        </h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6 mt-12">
+          <!-- Product 1 -->
+          <div class="bg-[#1f1f1f] p-4 rounded-lg">
+            <img
+              src="./assets/icons/bio-prost.svg"
+              alt="Product 1"
+              class="mx-auto mb-4 h-32"
+            />
+            <p class="font-bold">300k sales</p>
+            <p class="text-purple-400">137 k dollars</p>
+            <p class="text-gray-400 text-sm">13k requests</p>
+          </div>
+          <!-- Product 2 -->
+          <div class="bg-[#1f1f1f] p-4 rounded-lg">
+            <img
+              src="./assets/icons/product2.svg"
+              alt="Product 2"
+              class="mx-auto mb-4 h-32"
+            />
+            <p class="font-bold">295k sales</p>
+            <p class="text-purple-400">112k dollars</p>
+            <p class="text-gray-400 text-sm">8k requests</p>
+          </div>
+          <!-- Product 3 -->
+          <div class="bg-[#1f1f1f] p-4 rounded-lg">
+            <img
+              src="./assets/icons/product3.svg"
+              alt="Product 3"
+              class="mx-auto mb-4 h-32"
+            />
+            <p class="font-bold">157k sales</p>
+            <p class="text-purple-400">108.5k dollars</p>
+            <p class="text-gray-400 text-sm">8k requests</p>
+          </div>
+          <!-- Product 4 -->
+          <div class="bg-[#1f1f1f] p-4 rounded-lg">
+            <img
+              src="./assets/icons/product4.svg"
+              alt="Product 4"
+              class="mx-auto mb-4 h-32"
+            />
+            <p class="font-bold">183k sales</p>
+            <p class="text-purple-400">63k dollars</p>
+            <p class="text-gray-400 text-sm">7.5k requests</p>
+          </div>
+          <!-- Product 5 (Hidden on some screens) -->
+          <div class="bg-[#1f1f1f] p-4 rounded-lg hidden lg:block">
+            <img
+              src="./assets/icons/product4.svg"
+              alt="Product 5"
+              class="mx-auto mb-4 h-32 opacity-50"
+            />
+            <p class="font-bold">300k sales</p>
+            <p class="text-purple-400">137 k dollars</p>
+            <p class="text-gray-400 text-sm">13k requests</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Highlight Section -->
+    <section class="py-12 px-6">
+      <div
+        class="container mx-auto card flex flex-col md:flex-row items-center justify-center text-center md:text-left gap-8"
+      >
+        <img
+          src="./assets/icons/bio-prost.svg"
+          alt="Bioprost brand"
+          class="h-40"
+        />
+        <p class="text-2xl font-bold">
+          Bioprost brand <span class="text-purple-400">recognition</span> is
+          about 80% in the South American market
+        </p>
+      </div>
+    </section>
+
+    <!-- Platform Section -->
+    <section class="py-20 px-6 bg-white">
+      <div class="container mx-auto text-center">
+        <h2 class="section-title">
+          Convenient platform for traffic management
+        </h2>
+        <div class="relative mt-12">
+          <img
+            src= "./assets/icons/website.svg"
+            alt="Platform dashboard on a laptop"
+            class="mx-auto"
+          />
+          
+         
+        <button class="main-button mt-12">Join to the team</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 border-t border-gray-700">
+      <div
+        class="container mx-auto flex flex-col md:flex-row justify-between items-center text-center md:text-left"
+      >
+        <h2 class="text-xl font-bold mb-4 md:mb-0">OfferStore</h2>
+        <nav
+          class="flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-8 items-center text-sm"
+        >
+          <a href="#" class="text-gray-300 hover:text-white">Advantages</a>
+          <a href="#" class="text-gray-300 hover:text-white">Products</a>
+          <a href="#" class="text-gray-300 hover:text-white">Contacts</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
